@@ -1,0 +1,18 @@
+# Release & compiled binaries (published via GitHub Releases, not Git)
+dist/
+release_bin/
+build/bin/
+*.exe
+*.xpi
+*.zip
+
+# Frontend build & dependencies
+frontend/node_modules/
+frontend/dist/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
